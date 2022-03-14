@@ -8,3 +8,7 @@ The main purpose of this wiki is to provide
 * an inventory of automated theorem provers producing proofs
 * description of proof formats
 * an inventory of checking tools for these proof formats.
+
+## List of Solvers and Provers
+
+## List of Proof Formats
