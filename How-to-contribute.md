@@ -17,4 +17,4 @@ todo
 
 ## How to report errors etc.
 
-todo
+via issues.
