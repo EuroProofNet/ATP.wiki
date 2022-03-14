@@ -9,6 +9,15 @@ The main purpose of this wiki is to provide
 * description of proof formats
 * an inventory of checking tools for these proof formats.
 
+## How to contribute
+
+TODO
+
+TODO link to templates
+
 ## List of Solvers and Provers
 
 ## List of Proof Formats
+
+
+## License
