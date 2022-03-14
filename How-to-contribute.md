@@ -8,7 +8,7 @@ If you want to add your (or your team's) prover or solver to the inventory wiki,
 4. For the input/output format ....
    1. If the system is using a standard format that is already listed in the [list of formats], please give the link to the respective format. Please indicate derogations and/or extensions of the standard.
    2. If the system is using a standard format that is not yet listed in the [list of formats], please add a short description of the format there (see below) and add its link to your system's description. Please indicate derogations and/or extensions of the standard.
-   3. If the system is using an individual format, please describe it carefully (see below).
+   3. If the system is using a system-specific format, please describe it carefully.
 4. Add the system to the table of systems on the [home] page
 
 
