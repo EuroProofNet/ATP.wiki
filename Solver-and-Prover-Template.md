@@ -20,8 +20,11 @@ In case the proof format is system-specific, provide here the description of the
 
 In case the proof format is shared, link to the existing format page (create one if not available yet).  Please indicate derogations and/or extensions of the standard.
 
-## Other relevant information
-
 ## Official Page
 
 Provide here a link to the tool and its documentation
+
+## Other relevant information
+
+For instance: where is the tool mainly used?  Maybe provide a small usage example...
+
