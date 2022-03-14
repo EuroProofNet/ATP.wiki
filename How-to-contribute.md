@@ -1,1 +1,3 @@
-tba
+If you want to add your (or your team's) prover or solver to the inventory wiki, please carefully follow the below steps. This guide aims at helping to have a uniform presentation of the different systems. Each entry will be checked by the editors.
+
+... description of the process here ... 
