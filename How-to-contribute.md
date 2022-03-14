@@ -1,3 +1,16 @@
 If you want to add your (or your team's) prover or solver to the inventory wiki, please carefully follow the below steps. This guide aims at helping to have a uniform presentation of the different systems. Each entry will be checked by the editors.
 
-... description of the process here ... 
+## How to contribute provers and solvers
+
+1. Add a new page to the wiki, the name of that page needs to be the name of your system
+2. Copy/paste the template from ... link of template ... to your new page
+3. For the input/output format ....
+   1. If the system is using a standard format that is already listed in the [list of formats], please give the link to the respective format. Please indicate derogations and/or extensions of the standard.
+   2. If the system is using a standard format that is not yet listed in the [list of formats], please add a short description of the format there (see below) and add its link to your system's description. Please indicate derogations and/or extensions of the standard.
+   3. If the system is using an individual format, please describe it carefully (see below).
+4. Add the system to the table of systems on the [home] page
+
+
+## How to contribute proof formats/standards
+
+todo
