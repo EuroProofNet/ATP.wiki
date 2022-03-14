@@ -1,4 +1,4 @@
-# This is the Automated Theorem Prover wiki for EuroProofNet
+# EuroProofNet Automated Theorem Prover wiki
 
 EuroProofNet is the European research network on digital proofs. EuroProofNet aims at boosting the interoperability and usability of proof systems. EuroProofNet is a COST action started on November 2021 gathering more than 220 researchers from 30 different countries.
 
