@@ -8,5 +8,5 @@
 
 ## Proof Format
 
-## Official page
+## Official Page
 
