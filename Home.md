@@ -11,7 +11,7 @@ The main purpose of this wiki is to provide
 
 ## How to contribute
 
-TODO See the [How-to-contribute] section for details.
+TODO See the [How to contribute] section for details.
 
 TODO link to templates
 
