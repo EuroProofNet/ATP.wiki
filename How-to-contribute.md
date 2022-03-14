@@ -14,3 +14,7 @@ If you want to add your (or your team's) prover or solver to the inventory wiki,
 ## How to contribute proof formats/standards
 
 todo
+
+## How to report errors etc.
+
+todo
