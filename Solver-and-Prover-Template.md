@@ -8,13 +8,17 @@ Is it open source?  If so, what is the license?
 
 ## Input Language
 
-Provide here some information about the input expressiveness.  Provide a link to the input language (e.g. [SMT-LIB 2.6](https://smtlib.cs.uiowa.edu/language.shtml)), with a short description of extensions if any, and link to find out detailed information.
+In case the input format is system-specific, provide here the description of the proof format.
+
+In case the input format is shared, link to the existing format page (create one if not available yet).  Please indicate derogations and/or extensions of the standard.
 
 ## Proof Format
 
-In case the proof format is specific to the tool, provide here the description of the proof format.
+In case the proof format is system-specific, provide here the description of the proof format.
 
-In case the proof format is shared, link to the existing format page (create one if not available yet).  Provide a description of the particularities of the format.
+In case the proof format is shared, link to the existing format page (create one if not available yet).  Please indicate derogations and/or extensions of the standard.
+
+## Other relevant information
 
 ## Official Page
 
