@@ -13,9 +13,20 @@ The main purpose of this wiki is to provide
 
 The inventory of provers and proof formats is open, freely accessible, and community-driven. For its build-up we depend on contributions from everybody building or using ATP systems, input and output formats, or related tools. Please help to complete the inventory by adding an entry for a theorem proving system. 
 
-Please see the [How to contribute](https://github.com/EuroProofNet/ATP/wiki/How-to-contribute) page for step-by-step instructions.
+Please see [[How to contribute]] for step-by-step instructions.
 
 ## List of Solvers and Provers
+
+The following table contains all provers that are currently curated by the EuroProofNet ATP inventory. Please click on the prover name for its detailed profile.
+
+| Name | License | Web site | Logic(s) | Formats | Status |
+| --- | ------ | :------: | -------- | ------- | ------| 
+| LEO-II | BSD-3 | [[link]](http://leoprover.org) | HOL | TPTP (THF) | archived |
+| Leo-III | BSD-3 | [[link]](https://github.com/leoprover/Leo-III) | HOL/FOL+poly, others | TPTP (various) | maintained |
+
+This is a draft table, subject to changes.
+
+TODO: Abbreviations for logics?
 
 ## List of Proof Formats
 
