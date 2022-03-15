@@ -1,8 +1,8 @@
 # EuroProofNet Automated Theorem Prover wiki
 
-EuroProofNet is the European research network on digital proofs. EuroProofNet aims at boosting the interoperability and usability of proof systems. EuroProofNet is a COST action started on November 2021 gathering more than 220 researchers from 30 different countries.
+[EuroProofNet](https://europroofnet.github.io/) is the European research network on digital proofs. EuroProofNet aims at boosting the interoperability and usability of proof systems. EuroProofNet is a [COST action](https://www.cost.eu/) started on November 2021 gathering more than 220 researchers from 30 different countries.
 
-The aim of this WG is to promote the output of detailed, checkable proofs from automated theorem provers. Work is under way for FOL/HOL theorem provers and SMT solvers, but the expressivity of their input languages renders the task significantly more complicated than e.g., in the propositional SAT world, with a higher need of coordination.
+The aim of [working group 2 (WG 2)](https://europroofnet.github.io/wg2/) is to promote the output of detailed, checkable proofs from automated theorem provers. Work is under way for FOL/HOL theorem provers and SMT solvers, but the expressivity of their input languages renders the task significantly more complicated than e.g., in the propositional SAT world, with a higher need of coordination.
 
 The main purpose of this wiki is to provide
 * an inventory of automated theorem provers producing proofs
@@ -11,9 +11,9 @@ The main purpose of this wiki is to provide
 
 ## How to contribute
 
-TODO See the [How to contribute](https://github.com/EuroProofNet/ATP/wiki/How-to-contribute) section for details.
+The inventory of provers and proof formats is open, freely accessible, and community-driven. For its build-up we depend on contributions from everybody building or using ATP systems, input and output formats, or related tools. Please help to complete the inventory by adding an entry for a theorem proving system. 
 
-TODO link to templates
+Please see the [How to contribute](https://github.com/EuroProofNet/ATP/wiki/How-to-contribute) page for step-by-step instructions.
 
 ## List of Solvers and Provers
 
