@@ -22,8 +22,8 @@ The following table contains all provers that are currently curated by the EuroP
 | Name | License | Web site | Logic(s) | Formats | Status |
 | --- | ------ | :------: | -------- | ------- | ------| 
 | [[LEO-II]](Solver-and-Prover-LEO-II.md) | BSD-3 | [[link]](http://leoprover.org) | HOL | TPTP (THF) | archived |
-| [[Leo-III]] | BSD-3 | [[link]](https://github.com/leoprover/Leo-III) | HOL/FOL+poly, others | TPTP (various) | maintained |
-| [[veriT]] | BSD-3 | [[link]](http://www.verit-solver.org/) | FOL/SMT | SMT-LIB 2.6 | maintained |
+| [[Leo-III]](Solver-and-Prover-Leo-III.md) | BSD-3 | [[link]](https://github.com/leoprover/Leo-III) | HOL/FOL+poly, others | TPTP (various) | maintained |
+| [[veriT]](Solver-and-Prover-veriT.md) | BSD-3 | [[link]](http://www.verit-solver.org/) | FOL/SMT | SMT-LIB 2.6 | maintained |
 
 This is a draft table, subject to changes.
 
@@ -33,9 +33,9 @@ TODO: Abbreviations for logics?
 
 | Name | Web site | Logic(s) | Status |
 | ---- | -------- | -------- | ------ |
-| [[Alethe]] | [[link]](https://gitlab.uliege.be/verit/alethe/) | FOL/SMT | under development |
-| [[SMT-LIB]] | [[link]](https://www.smt-lib.org/) | FOL/SMT/HOL | stable/maintained |
-| [[TSTP]] | [[link]](https://www.tptp.org/) | FOL/HOL | stable/maintained |
+| [[Alethe]](Format-Alethe.md) | [[link]](https://gitlab.uliege.be/verit/alethe/) | FOL/SMT | under development |
+| [[SMT-LIB]](Format-SMT-LIB.md) | [[link]](https://www.smt-lib.org/) | FOL/SMT/HOL | stable/maintained |
+| [[TSTP]](Format-TSTP.md) | [[link]](https://www.tptp.org/) | FOL/HOL | stable/maintained |
 
 ## License
 

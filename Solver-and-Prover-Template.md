@@ -1,4 +1,4 @@
-# Solver/Prover Template
+# Solver: Solver Name
 
 ## Short Description
 

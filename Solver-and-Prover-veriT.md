@@ -1,30 +1,27 @@
-# Solver/Prover Template
+# Solver: veriT
 
 ## Short Description
 
-Provide here some general information, e.g. where the solver is developed, by whom, since when.
+veriT is an SMT (Satisfiability Modulo Theories) solver. It is open-source, proof-producing, and complete for quantifier-free formulas with uninterpreted functions and linear arithmetic on real numbers and integers. It also offers good support for quantifiers.
 
-Is it open source?  If so, what is the license?
+veriT is open-source and distributed under the BSD license.
 
 ## Input Language
 
-Provide here some information about the input expressiveness.
-
-In case the input format is system-specific, provide here the description of the proof format.
-
-In case the input format is shared, link to the existing format page (create one if not available yet).  Please indicate derogations and/or extensions of the standard.
+The input format is [[SMT-LIB 2.6]](Format-SMT-LIB.md).  The language accepted by veriT corresponds to the quantified and unquantified logic with uninterpreted symbols and linear arithmetic.
 
 ## Proof Format
 
-In case the proof format is system-specific, provide here the description of the proof format.
-
-In case the proof format is shared, link to the existing format page (create one if not available yet).  Please indicate derogations and/or extensions of the standard.
+The input format is [[SMT-LIB 2.6]](Format-SMT-LIB.md).
 
 ## Official Page
 
-Provide here a link to the tool and its documentation
+[[The veriT web site is here]](https://www.veriT-solver.org)
 
 ## Other relevant information
 
-For instance: where is the tool mainly used?  Maybe provide a small usage example...
+veriT is used within the Sledgehammer module of Isabelle.  veriT's support for proofs, together with a reasonable efficiency, makes it very appropriate in this context.
 
+veriT is also used in the SMT plug-in for Rodin, an Eclipse-based development environment for Event-B.  The plug-in allows to use SMT-solvers to discharge proof obligations.
+
+veriT participates to the annual SMT competition [[SMT-COMP]](https://smt-comp.org).
