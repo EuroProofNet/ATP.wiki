@@ -21,8 +21,8 @@ The following table contains all provers that are currently curated by the EuroP
 
 | Name | License | Web site | Logic(s) | Formats | Status |
 | --- | ------ | :------: | -------- | ------- | ------| 
-| LEO-II | BSD-3 | [[link]](http://leoprover.org) | HOL | TPTP (THF) | archived |
-| Leo-III | BSD-3 | [[link]](https://github.com/leoprover/Leo-III) | HOL/FOL+poly, others | TPTP (various) | maintained |
+| [[LEO-II]] | BSD-3 | [[link]](http://leoprover.org) | HOL | TPTP (THF) | archived |
+| [[Leo-III]] | BSD-3 | [[link]](https://github.com/leoprover/Leo-III) | HOL/FOL+poly, others | TPTP (various) | maintained |
 
 This is a draft table, subject to changes.
 
