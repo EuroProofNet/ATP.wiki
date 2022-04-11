@@ -8,15 +8,15 @@ The format is well-adopted among the SMT community, most SMT solvers accept the 
 
 ## Syntax
 
-[[The syntax is described in the external document provided on the SMT-LIB site here.]](https://smt-lib.org)
+[The syntax is described in the external document provided on the SMT-LIB site here.](https://smt-lib.org)
 
 ## Semantics
 
-[[The semantics is described in the external document provided on the SMT-LIB site here.]](https://smt-lib.org)
+[The semantics is described in the external document provided on the SMT-LIB site here.](https://smt-lib.org)
 
 ## Other Information
 
-The current stable version is SMT-LIB 2.6.  A new version, SMT-LIB 3.0, is currently being designed.   It will notably introduce higher-order features and a better module system for theory representation and combination thereof.  [[A preliminary proposal is available here]](https://smtlib.cs.uiowa.edu/Version3/version3.shtml)
+The current stable version is SMT-LIB 2.6.  A new version, SMT-LIB 3.0, is currently being designed.   It will notably introduce higher-order features and a better module system for theory representation and combination thereof.  [A preliminary proposal is available here](https://smtlib.cs.uiowa.edu/Version3/version3.shtml)
 
 ## Example
 
@@ -41,6 +41,6 @@ A simplistic formula in SMT-LIB format is provided below.  The first line specif
 
 ## External Links
 
-[[All the information about the SMT-LIB initiative, including the standard documents are provided on the SMT-LIB site here.]](https://smt-lib.org)
+[All the information about the SMT-LIB initiative, including the standard documents are provided on the SMT-LIB site here.](https://smt-lib.org)
 
 

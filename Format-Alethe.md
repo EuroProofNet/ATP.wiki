@@ -2,15 +2,15 @@
 
 ## Short Description
 
-The Alethe is a proof format inspired from the [[SMT-LIB]](Format-SMT-LIB.md) input format, essentially meant for SMT solvers.  Terms and formulas adopt the SMT-LIB format.  Rules include resolution, various rules to support usual SMT operations, and sub-proofs.
+The Alethe is a proof format inspired from the [SMT-LIB](Format-SMT-LIB) input format, essentially meant for SMT solvers.  Terms and formulas adopt the SMT-LIB format.  Rules include resolution, various rules to support usual SMT operations, and sub-proofs.
 
 ## Syntax
 
-[[The syntax is described in the external document here.]](https://verit.loria.fr/documentation/alethe-spec.pdf)
+[The syntax is described in the external document here.](https://verit.loria.fr/documentation/alethe-spec.pdf)
 
 ## Semantics
 
-[[The semantics is described in the external document here.]](https://verit.loria.fr/documentation/alethe-spec.pdf)
+[The semantics is described in the external document here.](https://verit.loria.fr/documentation/alethe-spec.pdf)
 
 ## Other Information
 
@@ -41,8 +41,8 @@ instantiaton and resolution steps (line 10–15).
 
 ## External Links
 
-[[The full documentation of the Alethe proof format can be found here.]](https://verit.loria.fr/documentation/alethe-spec.pdf)
+[The full documentation of the Alethe proof format can be found here.](https://verit.loria.fr/documentation/alethe-spec.pdf)
 
-[[The source of the format is maintained in this git repository.]](https://gitlab.uliege.be/verit/alethe/)
+[The source of the format is maintained in this git repository.](https://gitlab.uliege.be/verit/alethe/)
 
 
