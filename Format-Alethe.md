@@ -37,7 +37,8 @@ instantiaton and resolution steps (line 10–15).
 :rule forall_inst :args ((:= vr5 a)))
 (step t16 (cl (not (forall ((vr5 U)) (p vr5))) (p a))
 :rule or :premises (t15))
-(step t17 (cl) :rule resolution :premises (t16 h1 t14))'''
+(step t17 (cl) :rule resolution :premises (t16 h1 t14))
+```
 
 ## External Links
 
