@@ -8,11 +8,11 @@ veriT is open-source and distributed under the BSD license.
 
 ## Input Language
 
-The input format is [[SMT-LIB 2.6]](Format-SMT-LIB.md).  The language accepted by veriT corresponds to the quantified and unquantified logic with uninterpreted symbols and linear arithmetic.
+The input format is [[SMT-LIB 2.6]](Format-SMT-LIB).  The language accepted by veriT corresponds to the quantified and unquantified logic with uninterpreted symbols and linear arithmetic.
 
 ## Proof Format
 
-The input format is [[SMT-LIB 2.6]](Format-SMT-LIB.md).
+The input format is [[SMT-LIB 2.6]](Format-SMT-LIB).
 
 ## Official Page
 
