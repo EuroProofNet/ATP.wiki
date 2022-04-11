@@ -37,7 +37,8 @@ A simplistic formula in SMT-LIB format is provided below.  The first line specif
 (assert (= a 2))
 (assert (= c 0))
 (check-sat)
-(exit)'''
+(exit)
+```
 
 ## External Links
 
