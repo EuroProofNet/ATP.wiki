@@ -22,7 +22,7 @@ The current stable version is SMT-LIB 2.6.  A new version, SMT-LIB 3.0, is curre
 
 A simplistic formula in SMT-LIB format is provided below.  The first line specifies the logic, i.e., the sorts (and their domain of interpretation) and symbols that are interpreted, particularly here allowing uninterpreted functions and linear arithmetic on integer to be used in the formula.  Then a certain amount of symbols are declared.  Formulas are asserted and the check-sat command notifies the solver that it should check the satisfiability of the above assertions.
 
-(set-logic UFLIA)
+```(set-logic UFLIA)
 (set-info :status unsat)
 (declare-fun a () Int)
 (declare-fun b () Int)
@@ -37,7 +37,7 @@ A simplistic formula in SMT-LIB format is provided below.  The first line specif
 (assert (= a 2))
 (assert (= c 0))
 (check-sat)
-(exit)
+(exit)'''
 
 ## External Links
 

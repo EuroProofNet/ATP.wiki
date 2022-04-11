@@ -22,7 +22,7 @@ In the following example, assumptions are first introduced (line 1–2); a
 subproof renames bound variables (line 4–8); the proof finishes with
 instantiaton and resolution steps (line 10–15).
 
-(assume h1 (not (p a)))
+```(assume h1 (not (p a)))
 (assume h2 (forall ((z1 U)) (forall ((z2 U)) (p z2))))
 ...
 (anchor :step t9 :args ((:= z2 vr4)))
@@ -37,7 +37,7 @@ instantiaton and resolution steps (line 10–15).
 :rule forall_inst :args ((:= vr5 a)))
 (step t16 (cl (not (forall ((vr5 U)) (p vr5))) (p a))
 :rule or :premises (t15))
-(step t17 (cl) :rule resolution :premises (t16 h1 t14))
+(step t17 (cl) :rule resolution :premises (t16 h1 t14))'''
 
 ## External Links
 
