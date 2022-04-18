@@ -2,29 +2,33 @@
 
 ## Short Description
 
-Provide here some general information, e.g. where the solver is developed, by whom, since when.
+Leo-III is an automated theorem prover for (polymorphic) higher-order logic. It is based on a paramodulation calculus with ordering constraints and, in tradition of its predecessor [LEO-II](../Solver-and-Prover-LEO-II), heavily relies on cooperation with external (mostly first-order) theorem provers for increased performance. Nevertheless, Leo-III can also be used as a stand-alone prover without employing any external cooperation.
+In addition for its HOL reasoning capabilities, Leo-III supports reasoning in many non-classical logics, e.g., quantified modal logics.
 
-Is it open source?  If so, what is the license?
+Leo-III is developed by [Alexander Steen](https://www.alexandersteen.de/), Max Wisniewski and [Christoph Benzmüller](http://christoph-benzmueller.de/) at Freie Universität Berlin (2014 - 2018), the University of Luxembourg (2018 - 2021) and the University of Greifswald (since 2022).
+
+Leo-III is open-source and licensed under the BSD 3-clause "New" or "Revised" License. 
 
 ## Input Language
 
-Provide here some information about the input expressiveness.
+Leo-III supports all common [TPTP](../Format-TPTP) dialects, including FOF, TFF, and THF as well as their rank-1 polymorphic derivatives.
+This corresponds to classical (unsorted and many-sorted) first-order logic and higher-order logics, respectively. Also, Leo-III supports some basic arithmetics and reasoning with choice.
 
-In case the input format is system-specific, provide here the description of the proof format.
-
-In case the input format is shared, link to the existing format page (create one if not available yet).  Please indicate derogations and/or extensions of the standard.
+Furthermore, Leo-III is the first ATP system to support the [non-classical TPTP format](../Format-TPTP#NCL), supporting first-order modal logics, deontic logics and epistemic logics, see [the Leo-III documentation](https://github.com/leoprover/Leo-III/blob/master/USAGE.md#modal-logic-reasoning) for details.
 
 ## Proof Format
 
-In case the proof format is system-specific, provide here the description of the proof format.
-
-In case the proof format is shared, link to the existing format page (create one if not available yet).  Please indicate derogations and/or extensions of the standard.
+LEO-II can output proofs in the [TSTP](../Format-TSTP) format.
 
 ## Official Page
 
-Provide here a link to the tool and its documentation
+https://github.com/leoprover/Leo-III
 
 ## Other relevant information
 
-For instance: where is the tool mainly used?  Maybe provide a small usage example...
+Leo-III is written in the Scala programming language.
 
+From 2014 - 2018, it was supported by the German National Research Foundation (DFG) under project BE 2501/11-1 (Leo-III).
+Leo-III may be cited with DOI [10.5281/zenodo.4435994](https://doi.org/10.5281/zenodo.4435994).
+
+Leo-III is included in the Sledgehammer tool of Isabelle/HOL.
