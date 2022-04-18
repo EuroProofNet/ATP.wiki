@@ -17,6 +17,7 @@ LEO-II can output proofs in the [TSTP](../Format-TSTP) format.
 ## Official Page
 
 http://leoprover.org/
+GitHub page at https://github.com/leoprover/LEO-II
 
 ## Other relevant information
 
