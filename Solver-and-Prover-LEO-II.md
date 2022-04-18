@@ -2,29 +2,27 @@
 
 ## Short Description
 
-Provide here some general information, e.g. where the solver is developed, by whom, since when.
+LEO-II is a standalone, resolution-based theorem prover for higher-order logic (HOL) designed for fruitful cooperation with specialist provers for natural fragments of higher-order logic. At present LEO-II can cooperate with [TPTP](../Format-TPTP) compliant first-order automated theorem provers such as [E](../Solver-and-Prover-E), [SPASS](../Solver-and-Prover-SPASS), [Gandalf](../Solver-and-Prover-Gandalf) and [Vampire](../Solver-and-Prover-Vampire).
 
-Is it open source?  If so, what is the license?
+LEO-II was developed by [Christoph Benzmüller](http://christoph-benzmueller.de), Frank Theiss and Nik Sultana. It is is implemented in Objective CAML and open-source under BSD 3-Clause License.
 
 ## Input Language
 
-Provide here some information about the input expressiveness.
-
-In case the input format is system-specific, provide here the description of the proof format.
-
-In case the input format is shared, link to the existing format page (create one if not available yet).  Please indicate derogations and/or extensions of the standard.
+The input language is [TPTP THF](../Format-TPTP#THF), more precisely its monomorphic variant TH0. This corresponds to simply typed classical higher-order logic, including, e.g., quantification over functions and predicates. Additionally, LEO-II also supports reasoning with choice.
 
 ## Proof Format
 
-In case the proof format is system-specific, provide here the description of the proof format.
-
-In case the proof format is shared, link to the existing format page (create one if not available yet).  Please indicate derogations and/or extensions of the standard.
+LEO-II can output proofs in the [TSTP](../Format-TSTP) format.
 
 ## Official Page
 
-Provide here a link to the tool and its documentation
+http://leoprover.org/
 
 ## Other relevant information
 
-For instance: where is the tool mainly used?  Maybe provide a small usage example...
+LEO-II was the winner of the THF division (automation of higher-order logic) at CASC-J5. LEO-II was the first theorem prover to support THF, FOF and CNF syntax.
+
+The development of LEO-II was supported by the EPRSC grant EP/D070511/1 at Cambridge University, England. Subsequently the project received support from EU grant PIIF-GA-2008-219982 (THFTPTP) and the German BMBF project Verisoft XT. More recently, LEO-II has been supported by the DFG research grant BE 2501/6-1 ONTOLEO.
+
+LEO-II is included in the Sledgehammer tool of Isabelle/HOL.
 
