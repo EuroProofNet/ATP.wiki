@@ -36,7 +36,7 @@ TODO: Abbreviations for logics?
 | [Alethe](Format-Alethe) | Output | [[link]](https://gitlab.uliege.be/verit/alethe/) | FOL/SMT | under development |
 | [SMT-LIB](Format-SMT-LIB) | Input | [[link]](https://www.smt-lib.org/) | FOL/SMT/HOL | stable/maintained |
 | [TPTP](Format-TPTP) | Input | [[link]](https://www.tptp.org/) | CNF/FOL/HOL | stable/maintained |
-| [TSTP](Format-TSTP) | Output | [[link]](https://www.tptp.org/) | CNF/FOL/HOL | stable/maintained |
+| [TPTP](Format-TPTP) | Output | [[link]](https://www.tptp.org/) | CNF/FOL/HOL | stable/maintained |
 
 ## License
 
