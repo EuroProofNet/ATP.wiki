@@ -38,6 +38,18 @@ for universal quantification, existential qantification, negation, disjunction, 
 implication, and equivalence.
 Equality and inequality are expressed as the infix operators `=` and `!=`.
 The *source* and *useful_info% are optional.
+
+The syntax of the TPTP languages is available in an
+[extended BNF](http://www.tptp.org/TPTP/SyntaxBNF.html).
+
+## Semantics
+
+The TPTP language provides syntax, and leaves semantics to the logic being used.
+
+## Other Information
+
+## Example
+
 An example annotated first-order formula, supplied from a file, is:
 ```
     fof(union,axiom,
@@ -48,17 +60,8 @@ An example annotated first-order formula, supplied from a file, is:
         file('SET006+0.ax',union),
         [description('Definition of union'), relevance(0.9)]).
 ```
-## Semantics
-
-## Other Information
-
-Are there several versions?  How do they differ?
-
-## Example
-
-Provide here a short example of an input or proof
 
 ## External Links
 
-Provide here the official link to the format
+The TPTP World is available from [`https://www.tptp.org`](https://www.tptp.org).
 
