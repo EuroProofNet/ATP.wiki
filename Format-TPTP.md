@@ -37,7 +37,7 @@ The basic logical connectives are
 for universal quantification, existential qantification, negation, disjunction, conjunction,
 implication, and equivalence.
 Equality and inequality are expressed as the infix operators `=` and `!=`.
-The *source* and *useful_info% are optional.
+The *source* and *useful_info* are optional.
 An example annotated first-order formula, supplied from a file, is:
 ```
     fof(union,axiom,
