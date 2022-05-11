@@ -39,6 +39,7 @@ implication, and equivalence.
 Equality and inequality are expressed as the infix operators `=` and `!=`.
 The *source* and *useful_info% are optional.
 An example annotated first-order formula, supplied from a file, is:
+```
     fof(union,axiom,
         ( ! [X,A,B] :
             ( member(X,union(A,B))
@@ -46,7 +47,7 @@ An example annotated first-order formula, supplied from a file, is:
               | member(X,B) ) )
         file('SET006+0.ax',union),
         [description('Definition of union'), relevance(0.9)]).
-
+```
 ## Semantics
 
 ## Other Information
