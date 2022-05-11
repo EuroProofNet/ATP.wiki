@@ -22,7 +22,7 @@ CASC competition between ATP systems.
 The top level building blocks of the TPTP language are *annotated formulae*.
 An annotated formula has the form:
 
-*language*`(`*name*`,`*role*`,`*formula*`,`*source*`,`*useful_info*`).`
+&nbsp;&nbsp;&nbsp;&nbsp;*language*`(`*name*`,`*role*`,`*formula*`,`*source*`,`*useful_info*`).`
 
 The *language*s supported are clause normal form (`cnf`), first-order form (`fof`), typed 
 first-order form (`tff`), and typed higher-order form (`thf`).
