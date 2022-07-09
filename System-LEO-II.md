@@ -1,23 +1,31 @@
-# Solver/Prover Template
+# LEO-II
+
+## People
+
+[Christoph Benzmüller](http://christoph-benzmueller.de), Frank Theiss and Nik Sultana.
 
 ## Short Description
 
 LEO-II is a standalone, resolution-based theorem prover for higher-order logic (HOL) designed for fruitful cooperation with specialist provers for natural fragments of higher-order logic. At present LEO-II can cooperate with [TPTP](../Format-TPTP) compliant first-order automated theorem provers such as [E](../Solver-and-Prover-E), [SPASS](../Solver-and-Prover-SPASS), [Gandalf](../Solver-and-Prover-Gandalf) and [Vampire](../Solver-and-Prover-Vampire).
 
-LEO-II was developed by [Christoph Benzmüller](http://christoph-benzmueller.de), Frank Theiss and Nik Sultana. It is is implemented in Objective CAML and open-source under BSD 3-Clause License.
+It is is implemented in Objective CAML and open-source under BSD 3-Clause License.
+
+## Capabilities
+
+- [X] Proving
+- [ ] Model finding
 
 ## Input Language
 
-The input language is [TPTP THF](../Format-TPTP#THF), more precisely its monomorphic variant TH0. This corresponds to simply typed classical higher-order logic, including, e.g., quantification over functions and predicates. Additionally, LEO-II also supports reasoning with choice.
+The input language is [[TPTP THF|Format-TPTP#THF]], more precisely its monomorphic variant TH0. This corresponds to simply typed classical higher-order logic, including, e.g., quantification over functions and predicates. Additionally, LEO-II also supports reasoning with choice.
 
 ## Proof Format
 
-LEO-II can output proofs in the [TSTP](../Format-TSTP) format.
+LEO-II can output proofs in the [[TSTP format|Format-TPTP#TSTP]].
 
 ## Official Page
 
 http://leoprover.org/
-GitHub page at https://github.com/leoprover/LEO-II
 
 ## Other relevant information
 
@@ -27,3 +35,10 @@ The development of LEO-II was supported by the EPRSC grant EP/D070511/1 at Cambr
 
 LEO-II is included in the Sledgehammer tool of Isabelle/HOL.
 
+## Status
+
+Archived at https://github.com/leoprover/LEO-II
+
+## References
+
+The Higher-Order Prover LEO-II. Benzmüller, C., Sultana, N., Paulson, L. C., & Theiss, F. Journal of Automated Reasoning, 55(4): 389-404, 2015. DOI: [10.1007/978-3-319-94205-6_8](http://doi.org/10.1007/978-3-319-94205-6_8). Preprint available at https://tinyurl.com/y7wg5w5w.
