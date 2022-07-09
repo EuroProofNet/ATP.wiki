@@ -7,7 +7,7 @@ List of people involved with the development of the system.
 
 ## Short Description
 
-Provide here some general information, e.g. where the solver is developed, by whom, since when.
+Provide here some general information.
 
 Is it open source?  If so, what is the license?
 
