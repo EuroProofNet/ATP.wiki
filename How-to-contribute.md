@@ -3,7 +3,7 @@ If you want to add your (or your team's) prover or solver to the inventory wiki,
 ## How to contribute provers and solvers
 
 1. Add a new page to the wiki, the name of that page needs to be in the format `System: <system name>` <br> where `<system name>` is the name of your system
-2. Copy/paste [the template](https://github.com/EuroProofNet/ATP/wiki/Solver-and-Prover-Template) to your new page
+2. Copy/paste [the template](https://github.com/EuroProofNet/ATP/wiki/System-Template) to your new page
 3. Fill in the information as asked from the template
 4. For the input/output format ....
    1. If the system is using a standard format that is already listed in the [list of formats], please give the link to the respective format. Please indicate derogations and/or extensions of the standard.
