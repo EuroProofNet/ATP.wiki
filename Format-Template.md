@@ -4,6 +4,8 @@ Remove Input/ if it is an output format only, /Output if it is an output format 
 
 Due to the variety of formats, the template is fairly relaxed.  Try to provide all the relevant information, or refer to an external link for all the detailed information.  In any way, provide enough information directly here so that readers can get an intuition of the format.
 
+## Names
+
 ## Short Description
 
 ## Syntax
@@ -22,3 +24,8 @@ Provide here a short example of an input or proof
 
 Provide here the official link to the format
 
+## References
+
+## Systems using this format
+
+[//]: # "This will be generated externally by the editors"
