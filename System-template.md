@@ -9,8 +9,6 @@ List of people involved with the development of the system.
 
 Provide here some general information.
 
-Is it open source?  If so, what is the license?
-
 ## Capabilities
 
 - [ ] Proving
@@ -61,6 +59,7 @@ Provide here a link to the tool and its documentation
 ## Other relevant information
 
 For instance: where is the tool mainly used?
+Is it open source?  If so, what is the license?
 System-specific restrictions (e.g., only on Linux).
 Maybe provide a small usage example...
 
