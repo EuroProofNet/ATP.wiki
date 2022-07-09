@@ -29,15 +29,7 @@ Furthermore, Leo-III is the first ATP system to support the [non-classical TPTP 
 
 ## Output
 
-How can a user interpret the output of the system easily (top-level perspective)?
-If you are following a standard (like TPTP SZS or SMT-Lib) just say so.
-If not, you can provide a table with common outputs (please adjust the following template as you see fit):
-
-| Output | Meaning |
-| --- | --- |
-| `Heureka x! ` | The system found a proof for input file `x`. |
-| `No can do x` | The system did not succeed in establishing any result for input file `x`. |
-| `Error error` | Something went wrong. |
+Leo-III follows the [SZS reporting standard](../Format-TPTP#SZS). 
 
 ## Proof Format
 
@@ -47,7 +39,7 @@ LEO-II can output proofs in the [TPTP](../Format-TPTP) format.
 
 ## Official Page
 
-[Provide here a link to the tool and its documentation](https://github.com/leoprover/Leo-III)
+[https://github.com/leoprover/Leo-III](https://github.com/leoprover/Leo-III)
 
 ## Other relevant information
 
@@ -65,5 +57,7 @@ Maintained
 
 ## References
 
-If possible, give a list of papers/documents (preferrably via DOIs) that give further details to the system.
+Alexander Steen, Christoph Benzmüller, Extensional Higher-Order Paramodulation in Leo-III. Journal of Automated Reasoning 65, pp. 775-807, 2021. DOI: [10.1007/s10817-021-09588-x](https://doi.org/10.1007/s10817-021-09588-x). Preprint available at [arXiv:1907.11501](https://arxiv.org/abs/1907.11501).
+
+Alexander Steen, [Extensional Paramodulation for Higher-Order Logic and its Effective Implementation Leo-III](http://www.aka-verlag.de/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=701&virtuemart_category_id=4&Itemid=482&lang=en). Dissertation, Freie Universität Berlin. Published in Dissertations in Artificial Intelligence (DISKI), volume 345, EAN/ISBN 978-3-89838-739-2, AKA-Verlag, 2018. Preprint available [here](https://www.alexandersteen.de/phd/thesis-steen.pdf).
 
