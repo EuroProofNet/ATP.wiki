@@ -24,6 +24,11 @@ In case the input format is system-specific, provide here the description of the
 
 In case the input format is shared, link to the existing format page (create one if not available yet).  Please indicate derogations and/or extensions of the standard.
 
+Remove comments (tags) of unsupported input formats (and then also remove this line).
+
+[//]: # "Format-In-SMT-LIB"
+[//]: # "Format-In-TPTP"
+
 ## Output
 
 How can a user interpret the output of the system easily (top-level perspective)?
@@ -44,6 +49,11 @@ In case the proof format is shared, link to the existing format page (create one
 
 In case there are no proofs outputted, please say so too.
 
+Remove comments (tags) of unsupported proof formats (and then also remove this line).
+
+[//]: # "Format-Out-Alethe"
+[//]: # "Format-Out-TPTP"
+
 ## Official Page
 
 Provide here a link to the tool and its documentation
@@ -62,3 +72,4 @@ or: Archived
 ## References
 
 If possible, give a list of papers/documents (preferrably via DOIs) that give further details to the system.
+
