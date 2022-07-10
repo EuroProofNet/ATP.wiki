@@ -15,28 +15,13 @@ The inventory of provers and proof formats is open, freely accessible, and commu
 
 Please see [[How to contribute]] for step-by-step instructions.
 
-## List of Solvers and Provers
+## List of Systems
 
-The following table contains all provers that are currently curated by the EuroProofNet ATP inventory. Please click on the prover name for its detailed profile.
-
-| Name | License | Web site | Logic(s) | Formats | Status |
-| --- | ------ | :------: | -------- | ------- | ------| 
-| [[LEO-II\|System-LEO-II]] | BSD-3 | [[link]](http://leoprover.org) | HOL | TPTP (THF) | archived |
-| [[Leo-III\|System-Leo-III]]| BSD-3 | [[link]](https://github.com/leoprover/Leo-III) | HOL/FOL+poly, others | TPTP (various) | maintained |
-| [[veriT\|System-veriT]] | BSD-3 | [[link]](http://www.verit-solver.org/) | FOL/SMT | SMT-LIB 2.6 | maintained |
-
-This is a draft table, subject to changes.
-
-TODO: Abbreviations for logics?
+See [[list of systems]].
 
 ## List of Input/Proof Formats
 
-| Name | Input/Output? | Web site | Logic(s) | Status |
-| ---- | -------- | -------- | -------- | ------ |
-| [[Alethe\|Format-Alethe]] | Output | [[link]](https://gitlab.uliege.be/verit/alethe/) | FOL/SMT | under development |
-| [[SMT-LIB\|Format-SMT-LIB]] | Input | [[link]](https://www.smt-lib.org/) | FOL/SMT/HOL | stable/maintained |
-| [[TPTP\|Format-TPTP]] | Input+Output | [[link]](https://www.tptp.org/) | CNF/FOL/HOL | stable/maintained |
-| [[Zipperposition\|Format-Zipperposition]] | Input+Output | [[link]](https://github.com/sneeuwballen/zipperposition) | FOL/HOL | stable/maintained |
+See [[list of formats]].
 
 ## License
 
