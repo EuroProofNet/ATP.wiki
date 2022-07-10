@@ -1,4 +1,4 @@
-# Solver: veriT
+# veriT
 
 ## People
 
@@ -49,5 +49,5 @@ Maintained
 
 ## References
 
-Thomas Bouton, Diego Caminha B. de Oliveira, David D{\'e}harbe and Pascal Fontaine.  veriT: An Open, Trustable and Efficient SMT-Solver. Proc. of CADE-22, volume 5563 of Lecture Notes in Computer Science, pp. 151-156, 2009. DOI: [10.1007/978-3-642-02959-2_12](https://doi.org/10.1007/978-3-642-02959-2_12).
+Thomas Bouton, Diego Caminha B. de Oliveira, David Déharbe and Pascal Fontaine.  veriT: An Open, Trustable and Efficient SMT-Solver. Proc. of CADE-22, volume 5563 of Lecture Notes in Computer Science, pp. 151-156, 2009. DOI: [10.1007/978-3-642-02959-2_12](https://doi.org/10.1007/978-3-642-02959-2_12).
 
