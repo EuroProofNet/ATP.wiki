@@ -1,0 +1,6 @@
+| Name | Input/Output? | Web site | Logic(s) | Status |
+| ---- | -------- | -------- | -------- | ------ |
+| [[Alethe\|Format-Alethe]] | Output | [[link]](https://gitlab.uliege.be/verit/alethe/) | FOL/SMT | under development |
+| [[SMT-LIB\|Format-SMT-LIB]] | Input | [[link]](https://www.smt-lib.org/) | FOL/SMT/HOL | stable/maintained |
+| [[TPTP\|Format-TPTP]] | Input+Output | [[link]](https://www.tptp.org/) | CNF/FOL/HOL | stable/maintained |
+| [[Zipperposition\|Format-Zipperposition]] | Input+Output | [[link]](https://github.com/sneeuwballen/zipperposition) | FOL/HOL | stable/maintained |
