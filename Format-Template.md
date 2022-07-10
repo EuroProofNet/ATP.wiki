@@ -29,3 +29,9 @@ Provide here the official link to the format
 ## Systems using this format
 
 [//]: # "This will be generated externally by the editors"
+
+## Tools
+
+Add here a one line description of the tools around the format (e.g. tools to check syntax, parsers, visualization tools...) together with a link.
+
+Erase this section if empty.

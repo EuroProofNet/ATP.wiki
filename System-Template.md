@@ -72,3 +72,8 @@ or: Archived
 
 If possible, give a list of papers/documents (preferrably via DOIs) that give further details to the system.
 
+## Tools
+
+Add here a one line description of the tools around the system (e.g. tools to check the specific proof format, tuning tools, evaluation tools, debuggers...) together with a link.
+
+Erase this section if empty.
