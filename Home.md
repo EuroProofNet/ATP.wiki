@@ -5,8 +5,11 @@
 The aim of [working group 2 (WG 2)](https://europroofnet.github.io/wg2/) is to promote the output of detailed, checkable proofs from automated theorem provers. Work is under way for FOL/HOL theorem provers and SMT solvers, but the expressivity of their input languages renders the task significantly more complicated than e.g., in the propositional SAT world, with a higher need of coordination.
 
 The main purpose of this wiki is to provide
+
 * an inventory of automated theorem provers producing proofs
+
 * description of proof formats
+
 * an inventory of checking tools for these proof formats.
 
 ## How to contribute

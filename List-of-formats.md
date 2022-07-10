@@ -1,3 +1,5 @@
+# List of formats
+
 The following table contains all input formats and proof formats that are currently curated by the EuroProofNet ATP inventory. Please click on the format name for its detailed profile.
 
 | Name | Input/Output? | Web site | Logic(s) | Status |

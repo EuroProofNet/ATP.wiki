@@ -1,3 +1,5 @@
+# List of systems
+
 The following table contains all systems that are currently curated by the EuroProofNet ATP inventory.
 Please click on the prover name for its detailed profile.
 
