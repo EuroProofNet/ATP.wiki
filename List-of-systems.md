@@ -7,7 +7,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | --- | :------: | ------- | ------| 
 | [[5alarm\|System-5alarm]] | ??? | [[TPTP\|Format-TPTP]] | ??? | 
 | [[agsyHOL\|System-agsyHOL]] | [[link]](https://github.com/frelindb/agsyHOL) | [[TPTP\|Format-TPTP]] | ??? | 
-| [[Alt-Ergo\|System-Alt-Ergo]] | [[link]](http://alt-ergo.lri.fr) | [[TPTP\|Format-TPTP]] | ??? | 
+| [[Alt-Ergo\|System-Alt-Ergo]] | [[link]](http://alt-ergo.lri.fr) |  [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | ??? | 
 | [[Beagle\|System-Beagle]] | [[link]](http://users.cecs.anu.edu.au/~baumgart/systems/beagle/) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[Bliksem\|System-Bliksem]] | [[link]](http://www.ii.uni.wroc.pl/~nivelle/software/bliksem) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[CARINE\|System-CARINE]] | [[link]](http://www.atpcarine.com/) | [[Carine\|Format-Carine]] | ??? | 
@@ -17,8 +17,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[CSE\|System-CSE]] | ??? | [[TPTP\|Format-TPTP]] | ??? | 
 | [[CSE_E\|System-CSE_E]] | ??? | [[TPTP\|Format-TPTP]] | ??? | 
 | [[CSE-F\|System-CSE-F]] | ??? | [[TPTP\|Format-TPTP]] | ??? | 
-| [[cvc5\|System-cvc5]] | [[link]](http://cvc4.cs.nyu.edu/web/) | [[TPTP\|Format-TPTP]] | ??? | 
-| [[cvc5-SAT\|System-cvc5-SAT]] | [[link]](http://cvc4.cs.nyu.edu/web/) | [[TPTP\|Format-TPTP]] | ??? | 
+| [[cvc5\|System-cvc5]] | [[link]](http://cvc4.cs.nyu.edu/web/) | [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | ??? | 
 | [[Darwin\|System-Darwin]] | [[link]](http://goedel.cs.uiowa.edu/Darwin/) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[DarwinFM\|System-DarwinFM]] | [[link]](http://goedel.cs.uiowa.edu/Darwin/) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[DCTP\|System-DCTP]] | ??? | [[TPTP\|Format-TPTP]] | ??? | 
@@ -51,7 +50,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[Imogen\|System-Imogen]] | [[link]](http://www.seanmcl.com/research/imogen/) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[ileanCoP\|System-ileanCoP]] | [[link]](http://www.leancop.de/ileancop) | [[Leancop\|Format-Leancop]] | ??? | 
 | [[Infinox\|System-Infinox]] | ??? | [[TPTP\|Format-TPTP]] | ??? | 
-| [[iProver\|System-iProver]] | [[link]](http://www.cs.man.ac.uk/~korovink/iprover/) | [[TPTP\|Format-TPTP]] | ??? | 
+| [[iProver\|System-iProver]] | [[link]](http://www.cs.man.ac.uk/~korovink/iprover/) | [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | ??? | 
 | [[iProver-SAT\|System-iProver-SAT]] | [[link]](http://www.cs.man.ac.uk/~korovink/iprover/) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[iProverMo\|System-iProverMo]] | [[link]](http://www.ensiie.fr/~guillaume.burel/blackandwhite_iProverModulo.html.en) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[iProver-Eq\|System-iProver-Eq]] | [[link]](http://www.cs.man.ac.uk/~korovink/iprover/) | [[TPTP\|Format-TPTP]] | ??? | 
@@ -115,16 +114,23 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[ToFoF-SAT\|System-ToFoF-SAT]] | [[link]](http://www.cs.miami.edu/~tptp/ATPSystems/ToFoF/) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[TPS\|System-TPS]] | [[link]](http://gtps.math.cmu.edu/tps.html) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[Twee\|System-Twee]] | [[link]](http://nick8325.github.io/twee/) | [[TPTP\|Format-TPTP]] | ??? | 
-| [[Vampire\|System-Vampire]] | [[link]](https://vprover.github.io/) | [[TPTP\|Format-TPTP]] | ??? | 
+| [[Vampire\|System-Vampire]] | [[link]](https://vprover.github.io/) | [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | ??? | 
 | [[Vampire-SAT\|System-Vampire-SAT]] | [[link]](https://vprover.github.io/) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[Vampire-FXA\|System-Vampire-FXA]] | [[link]](https://vprover.github.io/) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[VanHElsing\|System-VanHElsing]] | ??? | [[TPTP\|Format-TPTP]] | ??? | 
 | [[veriT\|System-veriT]] | [[link]](http://www.verit-solver.org/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[Waldmeister\|System-Waldmeister]] | [[link]](http://www.waldmeister.org/) | [[TPTP\|Format-TPTP]] | ??? | 
-| [[Z3\|System-Z3]] | [[link]](https://github.com/Z3Prover/z3) | [[TPTP\|Format-TPTP]] | ??? | 
+| [[Z3\|System-Z3]] | [[link]](https://github.com/Z3Prover/z3) | [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | ??? | 
 | [[Zenon\|System-Zenon]] | [[link]](http://focal.inria.fr/zenon/) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[ZenonArith\|System-ZenonArith]] | [[link]](https://www.rocq.inria.fr/deducteam/ZenonArith/) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[ZenonModulo\|System-ZenonModulo]] | [[link]](http://deducteam.gforge.inria.fr/zenonmodulo/) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[Zipperposition\|System-Zipperposition]] | [[link]](https://github.com/sneeuwballen/zipperposition.git) | [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]], [[.zf\|Format-Zipperposition]] | maintained |
-
-
+| [[AProVE\|System-AProVE]] | [[link]](https://aprove.informatik.rwth-aachen.de/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
+| [[Bitwuzla\|System-Bitwuzla]] | [[link]](https://bitwuzla.github.io) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
+| [[COLIBRI\|System-COLIBRI]] | [[link]](http://colibri.frama-c.com/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
+| [[OpenSMT\|System-OpenSMT]] | [[link]](http://verify.inf.usi.ch/opensmt2) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
+| [[SMT-RAT\|System-SMT-RAT]] | [[link]](https://smtrat.github.io/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
+| [[SMTInterpol\|System-SMTInterpol]] | [[link]](https://ultimate.informatik.uni-freiburg.de/smtinterpol) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
+| [[STP\|SYSTEM-STP]] | [[link]](https://stp.github.io/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
+| [[Yices2\|System-Yices2]] | [[link]](https://yices.csl.sri.com) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
+| [[mc2\|System-mc2]] | [[link]](https://github.com/c-cube/mc2) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
