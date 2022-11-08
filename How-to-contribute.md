@@ -13,10 +13,10 @@ If you want to add your (or your team's) prover or solver to the inventory wiki,
 
 ## How to contribute proof formats/standards
 
-1. Add a new page to the wiki, the name of that page needs to be in the format `Format: <format name>` <br> where `<format name>` is the name of the input/output format.
+1. Add a new page to the wiki, the name of that page needs to be in the format `Format <format name>` <br> where `<format name>` is the name of the input/output format.
 2. Copy/paste [[Format Template]] to your new page.
 3. Fill in the information as asked from the template.
-4. Add the format to the table of formats on the [[home]] page.
+4. Add the format to the table of formats on the [[list of formats|List-of-formats]] page.
 
 ## How to report errors etc.
 
