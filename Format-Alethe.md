@@ -1,4 +1,4 @@
-# Format Alethe (Output)
+# Alethe (Output)
 
 ## Short Description
 

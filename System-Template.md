@@ -1,4 +1,4 @@
-# System Name (replace by real name)
+# <Provide the System Name Here>
 
 ## People
 

@@ -1,4 +1,4 @@
-# Format SMT-LIB (Input)
+# SMT-LIB (Input)
 
 ## Short Description
 
