@@ -12,19 +12,19 @@ The main purpose of this wiki is to provide
 
 * an inventory of checking tools for these proof formats.
 
-## How to contribute
+## Contributing
 
 The inventory of provers and proof formats is open, freely accessible, and community-driven. For its build-up we depend on contributions from everybody building or using ATP systems, input and output formats, or related tools. Please help to complete the inventory by adding an entry for a theorem proving system. 
 
-Please see [[How to contribute]] for step-by-step instructions.
+Please see [[How to contribute|How-to-contribute]] for step-by-step instructions.
 
-## List of Systems
+## Systems
 
-See [[list of systems]].
+See [[list of systems|List-of-systems]].
 
-## List of Input/Proof Formats
+## Input/Proof Formats
 
-See [[list of formats]].
+See [[list of formats|List-of-formats]].
 
 ## License
 
