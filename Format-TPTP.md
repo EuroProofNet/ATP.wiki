@@ -1,4 +1,4 @@
-# Format: TPTP (I/O)
+# Format TPTP (I/O)
 
 ## Short Description
 

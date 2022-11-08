@@ -1,4 +1,4 @@
-# Format: Provide the Name Here (Input/Output)
+# Format <Provide the Name Here> (Input/Output)
 
 Remove Input/ if it is an output format only, /Output if it is an output format only 
 
