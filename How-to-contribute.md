@@ -20,4 +20,4 @@ If you want to add your (or your team's) prover or solver to the inventory wiki,
 
 ## How to report errors etc.
 
-If you spot any errors in the wiki, please [[create an issue|issues]] via the repository's ticket system.
+If you spot any errors in the wiki, please [create an issue](https://github.com/EuroProofNet/ATP/issues) via the repository's ticket system.
