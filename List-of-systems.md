@@ -9,7 +9,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[agsyHOL\|System-agsyHOL]] | [[link]](https://github.com/frelindb/agsyHOL) | [[TPTP\|Format-TPTP]] | maintained | 
 | [[Alt-Ergo\|System-Alt-Ergo]] | [[link]](http://alt-ergo.lri.fr) |  [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | ??? | 
 | [[AProVE\|System-AProVE]] | [[link]](https://aprove.informatik.rwth-aachen.de/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
-| [[Beagle\|System-Beagle]] | [[link]](http://users.cecs.anu.edu.au/~baumgart/systems/beagle/) | [[TPTP\|Format-TPTP]] | ??? | 
+| [[Beagle\|System-Beagle]] | [[link]](https://bitbucket.org/peba123/beagle) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[Bitwuzla\|System-Bitwuzla]] | [[link]](https://bitwuzla.github.io) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[Bliksem\|System-Bliksem]] | [[link]](http://www.ii.uni.wroc.pl/~nivelle/software/bliksem) | [[TPTP\|Format-TPTP]] | ??? | 
 | [[cocATP\|System-cocATP]] | [[link]](https://personales.unican.es/camareroc/cocATP/SystemDescription_cocATP.html) | [[TPTP\|Format-TPTP]] | ??? | 
