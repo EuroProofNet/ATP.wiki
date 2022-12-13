@@ -21,6 +21,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[GKC\|System-GKC]] | [[link]](https://github.com/tammet/gkc) | [[TPTP\|Format-TPTP]] | maintained |
 | [[iProver\|System-iProver]] | [[link]](http://www.cs.man.ac.uk/~korovink/iprover/) | [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | maintained |
 | [[JavaRes\|System-JavaRes]] | [[link]](https://github.com/ontologyportal/JavaRes/) | [[TPTP\|Format-TPTP]] | maintained |
+| [[Larus\|System-Larus]]| [[link]](https://github.com/janicicpredrag/Larus) | [[TPTP\|Format-TPTP]] | maintained |
 | [[Leo-III\|System-Leo-III]]| [[link]](https://github.com/leoprover/Leo-III) | [[TPTP\|Format-TPTP]] | maintained |
 | [[mc2\|System-mc2]] | [[link]](https://github.com/c-cube/mc2) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[Metis\|System-Metis]] | [[link]](http://www.gilith.com/software/metis) | [[TPTP\|Format-TPTP]] | maintained |
