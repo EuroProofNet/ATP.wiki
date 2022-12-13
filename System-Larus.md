@@ -48,7 +48,7 @@ Research prototype. Maintained
 
 ## References
 
-Predrag Janicic, Julien Narboux. Theorem Proving as Constraint Solving with Coherent Logic. Journal of Automated Reasoning, 66, pages689–746 (2022), [⟨10.1007/s10817-022-09629-z⟩](https://dx.doi.org/10.1007/s10817-022-09629-z)
+Predrag Janicic, Julien Narboux. Theorem Proving as Constraint Solving with Coherent Logic. Journal of Automated Reasoning, 66, pages 689–746 (2022), [⟨10.1007/s10817-022-09629-z⟩](https://dx.doi.org/10.1007/s10817-022-09629-z)
 
 ## Tools
 
