@@ -14,13 +14,14 @@ logic.  It consists of an (optional) clausifier for pre-processing
 full first-order formulae into clausal form, and a saturation
 algorithm implementing an instance of the superposition calculus with
 negative literal selection and a number of redundancy elimination
-techniques, optionally with higher-order extensions. E is
-based on the DISCOUNT-loop variant of the /given-clause/
-algorithm, i.e., a strict separation of active and passive facts. No
-special rules for non-equational literals have been implemented.
-Resolution is effectively simulated by paramodulation and equality
-resolution. As of E 2.1, PicoSAT can be used to periodically
-check the (on-the-fly grounded) proof state for propositional unsatisf
+techniques, optionally with higher-order extensions. E is based on the
+DISCOUNT-loop variant of the /given-clause/ algorithm, i.e., a strict
+separation of active and passive facts. No special rules for
+non-equational literals have been implemented.  Resolution is
+effectively simulated by paramodulation and equality resolution. As of
+E 2.1, PicoSAT can be used to periodically check the (on-the-fly
+grounded) proof state for propositional unsatisfiability.
+
 
 ## Capabilities
 
