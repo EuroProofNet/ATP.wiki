@@ -75,6 +75,7 @@ Maintained
 S. Schulz. E – A Brainiac Theorem Prover. Journal of AI
 Communications, 15(2/3):111–126, 2002.
 
+
 Stephan Schulz, Simon Cruanes, Petar Vukmirovic: Faster, Higher,
 Stronger: E 2.3, Proceedings of the 27th Conference on Automated
 Deduction (CADE'19), Natal, Brazlil. Volume 11716 of LNAI. Springer,
@@ -86,7 +87,7 @@ Petar Vukmirovic, Jamin Christian Blanchette, Stephan Schulz:
 Extending a High-Performance Prover to Higher-Order Logic, Proceedings
 of the 29th Conference on Tools and Algorithms for the Construction
 and Analysis of Systems (TACAS'23), Paris, France, Volume 13994 of
-LNCS. Springer, 2023
+LNCS. Springer, 2023.
 https://doi.org/10.1007/978-3-031-30820-8_10
 
 
