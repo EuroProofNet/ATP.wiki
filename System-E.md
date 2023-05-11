@@ -19,7 +19,7 @@ based on the DISCOUNT-loop variant of the /given-clause/
 algorithm, i.e., a strict separation of active and passive facts. No
 special rules for non-equational literals have been implemented.
 Resolution is effectively simulated by paramodulation and equality
-resolution. As of E 2.1, PicoSAT [Bie2008] can be used to periodically
+resolution. As of E 2.1, PicoSAT can be used to periodically
 check the (on-the-fly grounded) proof state for propositional unsatisf
 
 ## Capabilities
@@ -29,10 +29,11 @@ check the (on-the-fly grounded) proof state for propositional unsatisf
 
 ## Input Language
 
-E supports SETHEO's LOP, TPTP-1/2 and the current TPTP-3/TSTP
-syntax. If the user does explicitly requests a syntax, it
-tries to automatically detect th inpt syntax, and usually succeeds. In
-particular, it should always recogizde TPTP-3 files correctly.
+E supports SETHEO's LOP, TPTP-1/2 and the current
+[[TPTP-3/TSTP|Format-TPTP]] syntax. If the user does explicitly
+requests a syntax, it tries to automatically detect the input syntax,
+and usually succeeds. In particular, it should always recogizde TPTP-3
+files correctly.
 
 [//]: # "Format-In-SMT-LIB"
 
@@ -43,8 +44,8 @@ E follows the [[SZS reporting standard|Format-TPTP#SZS]].
 
 ## Proof Format
 
-In addition to TPTP-3/TSTP, E also supports the historic PCL2 format,
-although it's use is deprecated.
+In addition to [[TPTP-3/TSTP|Format-TPTP]], E also supports the historic
+PCL2 format, although it's use is deprecated.
 
 [//]: # "Format-Out-TPTP"
 
