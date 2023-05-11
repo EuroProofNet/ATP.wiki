@@ -8,7 +8,7 @@ Stephan Schulz, Simon Cruanes, Martin Moehrmann, Petar Vukmirovic
 
 ## Short Description
 
-E 3.0 ] is a purely equational theorem prover for many-sorted
+E 3.0 is a purely equational theorem prover for many-sorted
 first-order logic with equality, and for monomorphic higher-order
 logic.  It consists of an (optional) clausifier for pre-processing
 full first-order formulae into clausal form, and a saturation
