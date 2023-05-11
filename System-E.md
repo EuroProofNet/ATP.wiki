@@ -48,9 +48,10 @@ although it's use is deprecated.
 
 [//]: # "Format-Out-TPTP"
 
+
 ## Official Page
 
-[https://www.eprover.org]
+[https://www.eprover.org](https://www.eprover.org)
 
 ## Other relevant information
 
