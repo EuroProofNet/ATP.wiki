@@ -13,6 +13,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[Beagle\|System-Beagle]] | [[link]](https://bitbucket.org/peba123/beagle) | [[TPTP\|Format-TPTP]] | maintained |
 | [[Bitwuzla\|System-Bitwuzla]] | [[link]](https://bitwuzla.github.io) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[COLIBRI\|System-COLIBRI]] | [[link]](http://colibri.frama-c.com/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
+| [[CSE\|System-CSE]] | ??? | [[TPTP\|Format-TPTP]] | maintained |
 | [[cvc5\|System-cvc5]] | [[link]](http://cvc4.cs.nyu.edu/web/) | [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | maintained |
 | [[Decider\|System-Decider]] | [[link]](http://www2.cms.hu-berlin.de/newlogic/webMathematica/Logic/home.jsp) | [[TPTP\|Format-TPTP]] | maintained |
 | [[E\|System-E]] | [[link]](http://www.eprover.org/) | [[TPTP\|Format-TPTP]] | maintained |
@@ -45,8 +46,11 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | Name | Web site | Format(s) | Status |
 | ---- | :------: | --------- | ------ |
 | [[5alarm\|System-5alarm]] | ??? | [[TPTP\|Format-TPTP]] | archived |
+| [[Bliksem\|System-Bliksem]] | [[link]](https://web.archive.org/web/20210802182937/https://ii.uni.wroc.pl/~nivelle/software/bliksem/) | [[TPTP\|Format-TPTP]] | archived |
+| [[cocATP\|System-cocATP]] | [[link]](https://www.tptp.org/CASC/J7/SystemDescriptions.html#cocATP---0.2.0) | [[TPTP\|Format-TPTP]] | ??? |
 | [[Crossbow\|System-Crossbow]] | [[link]](https://github.com/radekm/crossbow) | [[TPTP\|Format-TPTP]] | archived |
 | [[CSE-F\|System-CSE-F]] | ??? | [[TPTP\|Format-TPTP]] | archived |
+| [[Darwin\|System-Darwin]] | [[link]](https://web.archive.org/web/20110411015212/http://goedel.cs.uiowa.edu/Darwin/) | [[TPTP\|Format-TPTP]] | archived |
 | [[Dilemma\|System-Dilemma]] | [[link]](http://www.cs.chalmers.se/~mab/) | [[TPTP\|Format-TPTP]] | archived |
 | [[EQP\|System-EQP]] | [[link]](http://www.cs.unm.edu/~mccune/eqp/) | [[TPTP\|Format-TPTP]] | archived |
 | [[Fampire\|System-Fampire]] | [[link]](http://dreamers.com/lichlair/imagenes/bloodredmoon3.jpg) | [[TPTP\|Format-TPTP]] | archived |
@@ -95,11 +99,6 @@ More information about archived systems is available in the [Theorem Prover Muse
 
 | Name | Web site | Format(s) | Status |
 | ---- | :------: | --------- | ------ |
-| [[Bliksem\|System-Bliksem]] | [[link]](http://www.ii.uni.wroc.pl/~nivelle/software/bliksem) | [[TPTP\|Format-TPTP]] | ??? |
-| [[cocATP\|System-cocATP]] | [[link]](https://personales.unican.es/camareroc/cocATP/SystemDescription_cocATP.html) | [[TPTP\|Format-TPTP]] | ??? |
-| [[CSE_E\|System-CSE_E]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
-| [[CSE\|System-CSE]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
-| [[Darwin\|System-Darwin]] | [[link]](https://web.archive.org/web/20110411015212/http://goedel.cs.uiowa.edu/Darwin/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[DCTP\|System-DCTP]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
 | [[Drodi\|System-Drodi]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
 | [[E-MaLeS\|System-E-MaLeS]] | [[link]](http://www.cs.ru.nl/~kuehlwein/) | [[TPTP\|Format-TPTP]] | ??? |
