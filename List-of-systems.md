@@ -20,9 +20,11 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[Enigma\|System-Enigma]] | [[link]](https://github.com/ai4reason/enigmatic) | [[TPTP\|Format-TPTP]] | maintained |
 | [[Etableau\|System-Etableau]] | [[link]](https://github.com/hesterj/Etableau) | [[TPTP\|Format-TPTP]] | maintained |
 | [[GKC\|System-GKC]] | [[link]](https://github.com/tammet/gkc) | [[TPTP\|Format-TPTP]] | maintained |
+| [[HOLyHammer\|System-HOLyHammer]] | ??? | [[TPTP\|Format-TPTP]] | maintained |
 | [[iProver\|System-iProver]] | [[link]](http://www.cs.man.ac.uk/~korovink/iprover/) | [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | maintained |
 | [[JavaRes\|System-JavaRes]] | [[link]](https://github.com/ontologyportal/JavaRes/) | [[TPTP\|Format-TPTP]] | maintained |
 | [[Larus\|System-Larus]]| [[link]](https://github.com/janicicpredrag/Larus) | [[TPTP\|Format-TPTP]] | maintained |
+| [[Lash\|System-Lash]] | ??? | [[TPTP\|Format-TPTP]] | maintained |
 | [[Leo-III\|System-Leo-III]]| [[link]](https://github.com/leoprover/Leo-III) | [[TPTP\|Format-TPTP]] | maintained |
 | [[mc2\|System-mc2]] | [[link]](https://github.com/c-cube/mc2) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[Metis\|System-Metis]] | [[link]](http://www.gilith.com/software/metis) | [[TPTP\|Format-TPTP]] | maintained |
@@ -30,6 +32,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[nunchaku\|System-nunchaku]] | [[link]](https://github.com/nunchaku-inria/nunchaku) | [[.nun\|Format-Nunchaku]], [[TPTP\|Format-TPTP]], [[TIP\|Format-TIP]] | maintained |
 | [[OpenSMT\|System-OpenSMT]] | [[link]](http://verify.inf.usi.ch/opensmt2) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[Princess\|System-Princess]] | [[link]](http://www.philipp.ruemmer.org/princess.shtml) | [[TPTP\|Format-TPTP]] | maintained |
+| [[PyRes\|System-PyRes]] | [[link]](https://github.com/eprover/PyRes) | [[TPTP\|Format-TPTP]] | maintained |
 | [[SMT-RAT\|System-SMT-RAT]] | [[link]](https://smtrat.github.io/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[SMTInterpol\|System-SMTInterpol]] | [[link]](https://ultimate.informatik.uni-freiburg.de/smtinterpol) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[SPASS\|System-SPASS]] | [[link]](https://spass-prover.org/) | [[TPTP\|Format-TPTP]] | maintained |
@@ -62,6 +65,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[ileanCoP\|System-ileanCoP]] | [[link]](http://www.leancop.de/ileancop) | [[Leancop\|Format-Leancop]] | archived |
 | [[Imogen\|System-Imogen]] | [[link]](http://www.seanmcl.com/research/imogen/) | [[TPTP\|Format-TPTP]] | archived |
 | [[lazyCoP\|System-lazyCoP]] | [[link]](https://github.com/MichaelRawson/lazycop) | [[TPTP\|Format-TPTP]] | archived |
+| [[leanCoP\|System-leanCoP]] | [[link]](http://www.leancop.de/) | [[TPTP\|Format-TPTP]] | archived |
 | [[LeanTaP\|System-LeanTaP]] | [[link]](http://www.uni-koblenz.de/~beckert/leantap/) | [[Leantap\|Format-Leantap]] | archived |
 | [[LEO-II\|System-LEO-II]] | [[link]](http://leoprover.org) | [[TPTP\|Format-TPTP]] | archived |
 | [[Mace2\|System-Mace2]] | [[link]](http://www.cs.unm.edu/~mccune/otter/) | [[TPTP\|Format-TPTP]] | archived |
@@ -73,6 +77,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[Nitpick\|System-Nitpick]] | [[link]](http://www.cl.cam.ac.uk/research/hvg/Isabelle/) | [[TPTP\|Format-TPTP]] | archived |
 | [[omkbTT\|System-omkbTT]] | [[link]](http://cl-informatik.uibk.ac.at/software/omkbtt/) | [[TPTP\|Format-TPTP]] | archived |
 | [[Otter\|System-Otter]] | [[link]](http://www.cs.unm.edu/~mccune/otter/) | [[TPTP\|Format-TPTP]] | archived |
+| [[Paradox\|System-Paradox]] | [[link]](http://www.cs.chalmers.se/~koen/folkung/) | [[TPTP\|Format-TPTP]] | archived |
 | [[PEPR\|System-PEPR]] | [[link]](http://homepage.cs.uiowa.edu/~tiliang/pepr/) | [[TPTP\|Format-TPTP]] | archived |
 | [[PKRHyper\|System-PKRHyper]] | ??? | [[Protein\|Format-Protein]] | archived |
 | [[Prover9\|System-Prover9]] | [[link]](http://www.cs.unm.edu/~mccune/prover9/) | [[TPTP\|Format-TPTP]] | archived |
@@ -101,21 +106,15 @@ More information about archived systems is available in the [Theorem Prover Muse
 | ---- | :------: | --------- | ------ |
 | [[DCTP\|System-DCTP]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
 | [[Drodi\|System-Drodi]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
-| [[E-MaLeS\|System-E-MaLeS]] | [[link]](http://www.cs.ru.nl/~kuehlwein/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[ePrincess\|System-ePrincess]] | [[link]](http://user.it.uu.se/~petba168/breu/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[Equinox\|System-Equinox]] | [[link]](http://www.cs.chalmers.se/~koen/folkung/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[ET\|System-ET]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
 | [[Geo-III\|System-Geo-III]] | [[link]](https://web.archive.org/web/20210302125106/https://ii.uni.wroc.pl/~nivelle/software/geo/) | [[TPTP\|Format-TPTP]] | ??? |
-| [[HOLyHammer\|System-HOLyHammer]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
 | [[Infinox\|System-Infinox]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
 | [[iProverMo\|System-iProverMo]] | [[link]](http://www.ensiie.fr/~guillaume.burel/blackandwhite_iProverModulo.html.en) | [[TPTP\|Format-TPTP]] | ??? |
 | [[JGXYZ\|System-JGXYZ]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
-| [[Lash\|System-Lash]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
-| [[leanCoP\|System-leanCoP]] | [[link]](http://www.leancop.de/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[MaedMax\|System-MaedMax]] | [[link]](http://cl-informatik.uibk.ac.at/software/maedmax/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[Matita\|System-Matita]] | [[link]](http://matita.cs.unibo.it/) | [[TPTP\|Format-TPTP]] | ??? |
-| [[Paradox\|System-Paradox]] | [[link]](http://www.cs.chalmers.se/~koen/folkung/) | [[TPTP\|Format-TPTP]] | ??? |
-| [[PyRes\|System-PyRes]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
 | [[RPx\|System-RPx]] | [[link]](https://bitbucket.org/isafol/isafol/src/master/Functional_Ordered_Resolution_Prover/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[SATO\|System-SATO]] | [[link]](http://www.cs.uiowa.edu/~hzhang/sato/) | [[dimacs\|Format-Dimacs]] | ??? |
 | [[SSCPA\|System-SSCPA]] | [[link]](https://tptp.org/cgi-bin/SystemOnTPTP) | [[TPTP\|Format-TPTP]] | ??? |
