@@ -16,7 +16,14 @@ If you want to add your (or your team's) prover or solver to the inventory wiki,
 1. Add a new page to the wiki, the name of that page needs to be in the format `Format <format name>` <br> where `<format name>` is the name of the input/output format.
 2. Copy/paste [[Format Template]] to your new page.
 3. Fill in the information as asked from the template.
-4. Add the format to the table of formats on the [[list of formats|List-of-formats]] page.
+4. Add the format to the table of formats on the [[list of formats|List-of-tools]] page.
+
+## How to contribute tools
+
+1. Add a new page to the wiki, the name of that page needs to be in the format `Tool <tool name>` <br> where `<tool name>` is the name of the tool.
+2. Copy/paste [[Tool Template]] to your new page.
+3. Fill in the information as asked from the template.
+4. Add the tool to the table of tools on the [[list of tools|List-of-formats]] page.
 
 ## How to report errors etc.
 
