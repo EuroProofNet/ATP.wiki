@@ -7,5 +7,6 @@ Please click on the tool name for its detailed profile (if available) or [[contr
 
 | Name | Web site | Format(s) or System(s) | Purpose |
 | ---- | :------: | --------- | ------ |
+| [[carcara\|Tool-carcara]] | [[link]](https://github.com/ufmg-smite/carcara) | [[Alethe\|Format-Alethe]] | Proof checker | 
 | [[logic-embedding-tool\|Tool-logic-embedding-tool]] | [[link]](https://github.com/leoprover/logic-embedding/) | [[TPTP\|Format-TPTP]] | Encoding of non-classical logics into classical logic | 
 | [[scala-tptp-parser\|Tool-scala-tptp-parser]] | [[link]](https://github.com/leoprover/scala-tptp-parser) | [[TPTP\|Format-TPTP]] | Parsing library implemented in Scala | 
