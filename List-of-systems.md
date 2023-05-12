@@ -25,6 +25,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[iProver\|System-iProver]] | [[link]](http://www.cs.man.ac.uk/~korovink/iprover/) | [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | maintained 
 | [[Infinox\|System-Infinox]] | [[link]](https://github.com/nick8325/equinox) | [[TPTP\|Format-TPTP]] | maintained ||
 | [[JavaRes\|System-JavaRes]] | [[link]](https://github.com/ontologyportal/JavaRes/) | [[TPTP\|Format-TPTP]] | maintained |
+| [[JGXYZ\|System-JGXYZ]] | [[link]](https://www.tptp.org/Seminars/JGXYZ/Contents.html) | [[TPTP\|Format-TPTP]] | maintained |
 | [[Larus\|System-Larus]]| [[link]](https://github.com/janicicpredrag/Larus) | [[TPTP\|Format-TPTP]] | maintained |
 | [[Lash\|System-Lash]] | ??? | [[TPTP\|Format-TPTP]] | maintained |
 | [[Leo-III\|System-Leo-III]]| [[link]](https://github.com/leoprover/Leo-III) | [[TPTP\|Format-TPTP]] | maintained |
@@ -57,12 +58,14 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[Crossbow\|System-Crossbow]] | [[link]](https://github.com/radekm/crossbow) | [[TPTP\|Format-TPTP]] | archived |
 | [[CSE-F\|System-CSE-F]] | ??? | [[TPTP\|Format-TPTP]] | archived |
 | [[Darwin\|System-Darwin]] | [[link]](https://web.archive.org/web/20110411015212/http://goedel.cs.uiowa.edu/Darwin/) | [[TPTP\|Format-TPTP]] | archived |
+| [[DCTP\|System-DCTP]] | [[link]](https://www2.tcs.ifi.lmu.de/~letz/TU/dctp.html) | [[TPTP\|Format-TPTP]] | archived |
 | [[Dilemma\|System-Dilemma]] | [[link]](http://www.cs.chalmers.se/~mab/) | [[TPTP\|Format-TPTP]] | archived |
 | [[EQP\|System-EQP]] | [[link]](http://www.cs.unm.edu/~mccune/eqp/) | [[TPTP\|Format-TPTP]] | archived |
 | [[Fampire\|System-Fampire]] | [[link]](http://dreamers.com/lichlair/imagenes/bloodredmoon3.jpg) | [[TPTP\|Format-TPTP]] | archived |
 | [[FDP\|System-FDP]] | ??? | [[Protein\|Format-Protein]] | archived |
 | [[Fiesta\|System-Fiesta]] | ??? | [[Dedam\|Format-Dedam]] | archived |
 | [[FIMO\|System-FIMO]] | [[link]](http://potassco.sourceforge.net/) | [[TPTP\|Format-TPTP]] | archived |
+| [[Geo-III\|System-Geo-III]] | [[link]](https://cs-sst.github.io/faculty/nivelle/implementation/index) | [[TPTP\|Format-TPTP]] | archived |
 | [[GrAnDe\|System-GrAnDe]] | [[link]](http://www.cs.miami.edu/~tptp/ATPSystems/GrAnDe/) | [[TPTP\|Format-TPTP]] | archived |
 | [[H2WO4\|System-H2WO4]] | [[link]](http://www.karlin.mff.cuni.cz/~stanovsk/h2wo4/) | [[TPTP\|Format-TPTP]] | archived |
 | [[ileanCoP\|System-ileanCoP]] | [[link]](http://www.leancop.de/ileancop) | [[Leancop\|Format-Leancop]] | archived |
@@ -74,6 +77,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[LEO-II\|System-LEO-II]] | [[link]](http://leoprover.org) | [[TPTP\|Format-TPTP]] | archived |
 | [[Mace2\|System-Mace2]] | [[link]](http://www.cs.unm.edu/~mccune/otter/) | [[TPTP\|Format-TPTP]] | archived |
 | [[Mace4\|System-Mace4]] | [[link]](http://www.cs.unm.edu/~mccune/prover9/) | [[TPTP\|Format-TPTP]] | archived |
+| [[MaedMax\|System-MaedMax]] | [[link]](http://cl-informatik.uibk.ac.at/software/maedmax/) | [[TPTP\|Format-TPTP]] | archived |
 | [[MetaProver\|System-MetaProver]] | [[link]](http://www.cs.cmu.edu/~matts/MetaProver/) | [[TPTP\|Format-TPTP]] | archived |
 | [[MiniSAT\|System-MiniSAT]] | [[link]](http://minisat.se) | [[dimacs\|Format-Dimacs]] | archived |
 | [[Moca\|System-Moca]] | [[link]](http://www.jaist.ac.jp/project/maxcomp/) | [[TPTP\|Format-TPTP]] | archived |
@@ -84,6 +88,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[PEPR\|System-PEPR]] | [[link]](http://homepage.cs.uiowa.edu/~tiliang/pepr/) | [[TPTP\|Format-TPTP]] | archived |
 | [[PKRHyper\|System-PKRHyper]] | ??? | [[Protein\|Format-Protein]] | archived |
 | [[Prover9\|System-Prover9]] | [[link]](http://www.cs.unm.edu/~mccune/prover9/) | [[TPTP\|Format-TPTP]] | archived |
+| [[RPx\|System-RPx]] | [[link]](https://github.com/anderssch/RPx) | [[TPTP\|Format-TPTP]] | archived |
 | [[SaKo\|System-SaKo]] | [[link]](http://www.derivo.de/produkte/konclude.html) | [[TPTP\|Format-TPTP]] | archived |
 | [[Satallax-MaLeS\|System-Satallax-MaLeS]] | ??? | [[TPTP\|Format-TPTP]] | archived |
 | [[Satallax\|System-Satallax]] | [[link]](http://cl-informatik.uibk.ac.at/users/mfaerber/satallax.html) | [[TPTP\|Format-TPTP]] | archived |
@@ -104,15 +109,3 @@ Please click on the prover name for its detailed profile (if available) or [[con
 
 More information about archived systems is available in the [Theorem Prover Museum](https://theoremprover-museum.github.io/).
 
-## Unsorted systems
-
-| Name | Web site | Format(s) | Status |
-| ---- | :------: | --------- | ------ |
-| [[DCTP\|System-DCTP]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
-| [[ET\|System-ET]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
-| [[Geo-III\|System-Geo-III]] | [[link]](https://web.archive.org/web/20210302125106/https://ii.uni.wroc.pl/~nivelle/software/geo/) | [[TPTP\|Format-TPTP]] | ??? |
-| [[JGXYZ\|System-JGXYZ]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
-| [[MaedMax\|System-MaedMax]] | [[link]](http://cl-informatik.uibk.ac.at/software/maedmax/) | [[TPTP\|Format-TPTP]] | ??? |
-| [[Matita\|System-Matita]] | [[link]](http://matita.cs.unibo.it/) | [[TPTP\|Format-TPTP]] | ??? |
-| [[RPx\|System-RPx]] | [[link]](https://bitbucket.org/isafol/isafol/src/master/Functional_Ordered_Resolution_Prover/) | [[TPTP\|Format-TPTP]] | ??? |
-| [[SSCPA\|System-SSCPA]] | [[link]](https://tptp.org/cgi-bin/SystemOnTPTP) | [[TPTP\|Format-TPTP]] | ??? |
