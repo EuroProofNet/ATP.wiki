@@ -25,7 +25,9 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[Leo-III\|System-Leo-III]]| [[link]](https://github.com/leoprover/Leo-III) | [[TPTP\|Format-TPTP]] | maintained |
 | [[mc2\|System-mc2]] | [[link]](https://github.com/c-cube/mc2) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[Metis\|System-Metis]] | [[link]](http://www.gilith.com/software/metis) | [[TPTP\|Format-TPTP]] | maintained |
+| [[nanoCoP\|System-nanoCoP]] | [[link]](http://www.leancop.de/nanocop/index.html) | [[TPTP\|Format-TPTP]] | maintained |
 | [[OpenSMT\|System-OpenSMT]] | [[link]](http://verify.inf.usi.ch/opensmt2) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
+| [[Princess\|System-Princess]] | [[link]](http://www.philipp.ruemmer.org/princess.shtml) | [[TPTP\|Format-TPTP]] | maintained |
 | [[SMT-RAT\|System-SMT-RAT]] | [[link]](https://smtrat.github.io/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[SMTInterpol\|System-SMTInterpol]] | [[link]](https://ultimate.informatik.uni-freiburg.de/smtinterpol) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[SPASS\|System-SPASS]] | [[link]](https://spass-prover.org/) | [[TPTP\|Format-TPTP]] | maintained |
@@ -112,9 +114,7 @@ More information about archived systems is available in the [Theorem Prover Muse
 | [[leanCoP\|System-leanCoP]] | [[link]](http://www.leancop.de/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[MaedMax\|System-MaedMax]] | [[link]](http://cl-informatik.uibk.ac.at/software/maedmax/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[Matita\|System-Matita]] | [[link]](http://matita.cs.unibo.it/) | [[TPTP\|Format-TPTP]] | ??? |
-| [[nanoCoP\|System-nanoCoP]] | [[link]](http://www.leancop.de/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[Paradox\|System-Paradox]] | [[link]](http://www.cs.chalmers.se/~koen/folkung/) | [[TPTP\|Format-TPTP]] | ??? |
-| [[Princess\|System-Princess]] | [[link]](http://www.philipp.ruemmer.org/princess.shtml) | [[TPTP\|Format-TPTP]] | ??? |
 | [[PyRes\|System-PyRes]] | ??? | [[TPTP\|Format-TPTP]] | ??? |
 | [[RPx\|System-RPx]] | [[link]](https://bitbucket.org/isafol/isafol/src/master/Functional_Ordered_Resolution_Prover/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[SATO\|System-SATO]] | [[link]](http://www.cs.uiowa.edu/~hzhang/sato/) | [[dimacs\|Format-Dimacs]] | ??? |
