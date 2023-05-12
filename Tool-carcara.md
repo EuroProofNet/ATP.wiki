@@ -14,7 +14,7 @@ Carcara is an efficient, usable, and independent checker and elaborator for SMT 
 format. It was developed in the Rust programming language, and is available both as a command line
 program and as a Rust API.
 
-Carcara is open-source, and available at GitHub: https://github.com/ufmg-smite/carcara
+Carcara is open-source, and available on GitHub: https://github.com/ufmg-smite/carcara
 
 The checker has support for all rules defined in the [Alethe format
 documentation](https://verit.loria.fr/documentation/alethe-spec.pdf), and is able to check Alethe
@@ -29,7 +29,7 @@ finer-grained steps, outputting a new proof that is (in theory) easier to check.
 ## Other Information
 
 There is ongoing work to implement parellel proof checking in Carcara. Since the steps in a
-proof are in general independent, it is theory possible to check them in parallel.
+proof are in general independent, it is in theory possible to check them in parallel.
 
 ## Example
 
