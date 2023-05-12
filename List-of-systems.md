@@ -26,6 +26,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[mc2\|System-mc2]] | [[link]](https://github.com/c-cube/mc2) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[Metis\|System-Metis]] | [[link]](http://www.gilith.com/software/metis) | [[TPTP\|Format-TPTP]] | maintained |
 | [[nanoCoP\|System-nanoCoP]] | [[link]](http://www.leancop.de/nanocop/index.html) | [[TPTP\|Format-TPTP]] | maintained |
+| [[nunchaku\|System-nunchaku]] | [[link]](https://github.com/nunchaku-inria/nunchaku) | [[.nun\|Format-Nunchaku]], [[TPTP\|Format-TPTP]], [[TIP\|Format-TIP]] | maintained |
 | [[OpenSMT\|System-OpenSMT]] | [[link]](http://verify.inf.usi.ch/opensmt2) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[Princess\|System-Princess]] | [[link]](http://www.philipp.ruemmer.org/princess.shtml) | [[TPTP\|Format-TPTP]] | maintained |
 | [[SMT-RAT\|System-SMT-RAT]] | [[link]](https://smtrat.github.io/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
