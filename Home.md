@@ -20,11 +20,15 @@ Please see [[How to contribute|How-to-contribute]] for step-by-step instructions
 
 ## Systems
 
-See [[list of systems|List-of-systems]].
+See [[list of systems|List-of-systems]] for a collection of solvers/provers.
 
-## Input/Proof Formats
+## Input/Proof formats
 
-See [[list of formats|List-of-formats]].
+See [[list of formats|List-of-formats]] for a collection of input/output formats.
+
+## Tools
+
+See [[list of tools|List-of-tools]] for a collection of auxiliary tools for formats and/or systems.
 
 ## License
 
