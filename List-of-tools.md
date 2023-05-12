@@ -1,6 +1,6 @@
 # List of tools
 
-The following table contains tools that are known to the EuroProofNet ATP inventory. Tools provide additional functionality for specific [[solvers and provers|List-of-systems]] or for artifacts formulated in specific [[formats|List-of-formats]] 
+The following table contains tools that are known to the EuroProofNet ATP inventory. Tools provide additional functionality for specific [[solvers and provers|List-of-systems]] or for artifacts formulated in specific [[formats|List-of-formats]].
 Please click on the tool name for its detailed profile (if available) or [[contribute it|How to contribute]].
 
 ## Tools for input/output formats
