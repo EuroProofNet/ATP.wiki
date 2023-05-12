@@ -1,4 +1,5 @@
 * [[Home]]
 * [[List of systems]]
 * [[List of formats]]
+* [[List of tools]]
 * [[How to contribute]]
