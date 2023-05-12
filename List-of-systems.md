@@ -88,6 +88,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[Satallax-MaLeS\|System-Satallax-MaLeS]] | ??? | [[TPTP\|Format-TPTP]] | archived |
 | [[Satallax\|System-Satallax]] | [[link]](http://cl-informatik.uibk.ac.at/users/mfaerber/satallax.html) | [[TPTP\|Format-TPTP]] | archived |
 | [[SATCoP\|System-SATCoP]] | [[link]](http://www.cs.uiowa.edu/~hzhang/sato/) | [[TPTP\|Format-TPTP]] | archived |
+| [[SATO\|System-SATO]] | [[link]](http://www.cs.uiowa.edu/~hzhang/sato/) | [[dimacs\|Format-Dimacs]] | archived |
 | [[Scavenger\|System-Scavenger]] | [[link]](https://gitlab.com/aossie/Scavenger) | [[TPTP\|Format-TPTP]] | archived |
 | [[SInE\|System-SInE]] | [[link]](http://www.cs.man.ac.uk/~hoderk/sine/) | [[TPTP\|Format-TPTP]] | archived |
 | [[SNARK\|System-SNARK]] | [[link]](http://www.ai.sri.com/~stickel/snark.html) | [[TPTP\|Format-TPTP]] | archived |
@@ -114,5 +115,4 @@ More information about archived systems is available in the [Theorem Prover Muse
 | [[MaedMax\|System-MaedMax]] | [[link]](http://cl-informatik.uibk.ac.at/software/maedmax/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[Matita\|System-Matita]] | [[link]](http://matita.cs.unibo.it/) | [[TPTP\|Format-TPTP]] | ??? |
 | [[RPx\|System-RPx]] | [[link]](https://bitbucket.org/isafol/isafol/src/master/Functional_Ordered_Resolution_Prover/) | [[TPTP\|Format-TPTP]] | ??? |
-| [[SATO\|System-SATO]] | [[link]](http://www.cs.uiowa.edu/~hzhang/sato/) | [[dimacs\|Format-Dimacs]] | ??? |
 | [[SSCPA\|System-SSCPA]] | [[link]](https://tptp.org/cgi-bin/SystemOnTPTP) | [[TPTP\|Format-TPTP]] | ??? |
