@@ -13,7 +13,7 @@ systems of increasing complexity: a minimal resolution-based prover
 for clause logic, a prover for clause logic with refined calculus,
 heuristics, and indexing, and finally the main prover, which adds a
 clausifier and support for full first order logic with
-equality. Equality is handlef by automatically adding suitable axioms
+equality. Equality is handled by automatically adding suitable axioms
 for the given signature.
 
 The code is extensively documented in a literate programming style and
