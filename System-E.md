@@ -36,7 +36,7 @@ requests a syntax, it tries to automatically detect the input syntax,
 and usually succeeds. In particular, it should always recogizde TPTP-3
 files correctly.
 
-[//]: # "Format-In-SMT-LIB"
+[//]: # "Format-In-TPTP"
 
 ## Output
 
