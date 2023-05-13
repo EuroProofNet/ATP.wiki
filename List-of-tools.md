@@ -10,3 +10,4 @@ Please click on the tool name for its detailed profile (if available) or [[contr
 | [[carcara\|Tool-carcara]] | [[link]](https://github.com/ufmg-smite/carcara) | [[Alethe\|Format-Alethe]] | Proof checker | 
 | [[logic-embedding-tool\|Tool-logic-embedding-tool]] | [[link]](https://github.com/leoprover/logic-embedding/) | [[TPTP\|Format-TPTP]] | Encoding of non-classical logics into classical logic | 
 | [[scala-tptp-parser\|Tool-scala-tptp-parser]] | [[link]](https://github.com/leoprover/scala-tptp-parser) | [[TPTP\|Format-TPTP]] | Parsing library implemented in Scala | 
+| [[SMTCoq\|Tool-SMTCoq]] | [[link]](https://smtcoq.github.io/) | LFSC, veriT2016 ([[Alethe\|Format-Alethe]] under progress) | Certified proof checker |  
