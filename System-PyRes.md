@@ -69,3 +69,4 @@ Stephan Schulz, Adam Pease: Teaching Automated Theorem Proving by
 Example: PyRes 1.2 (system description), Proceedings of the 10th
 International Joint Conference on Automated Reasoning
 (IJCAR'20). Volume 12167 of LNAI. Springer, 2020.
+https://doi.org/10.1007/978-3-030-51054-1_9
