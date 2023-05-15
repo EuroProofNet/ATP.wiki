@@ -37,11 +37,3 @@ of how to use the tools and how to code in SUMO at https://youtube.com/@adampeas
 Pease, A., Schulz, S., (2014). [Knowledge Engineering for Large Ontologies with Sigma KEE 3.0](https://adampease.org/pe_sch_sigma.pdf), in Proceedings of IJCAR-2014.
 
 Pease, A., (2020). [A Programmer's Text Editor for a Logical Theory: The SUMOjEdit Editor (system description)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7324012/) Proc. of IJCAR-2020: Vol. 12167, Lecture Notes in Computer Science, Springer.
-
-## Links to Systems and Tools
-
-- [[The Alethe format.|Format-Alethe]]
-
-- [[The veriT SMT solver.|System-veriT]]
-
-- [[The cvc5 SMT solver.|System-cvc5]]
