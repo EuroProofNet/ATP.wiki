@@ -4,6 +4,8 @@ The following table contains all input formats and proof formats that are curren
 
 | Name | Input/Output? | Web site | Logic(s) | Status |
 | ---- | -------- | -------- | -------- | ------ |
+| DIMACS| Input   |          | SAT  | stable/maintained |
+| DRAT | Output   |          | SAT  | stable/maintained |
 | [[Alethe\|Format-Alethe]] | Output | [[link]](https://gitlab.uliege.be/verit/alethe/) | FOL/SMT | under development |
 | [[Nunchaku (.nun)\|Format-Nunchaku]] | Input | [[link]](https://github.com/nunchaku-inria/nunchaku) | HOL | stable/maintained |
 | [[SMT-LIB\|Format-SMT-LIB]] | Input | [[link]](https://www.smt-lib.org/) | FOL/SMT/HOL | stable/maintained |
