@@ -7,7 +7,7 @@ Adam Pease
 ## One Line Description
 
 Sigma is an integrated development environment for developing, debugging and deploying applications
-involving the Suggested Upper Merged Ontology
+involving the [[Suggested Upper Merged Ontology|https://www.ontologyportal.org]]
 
 ## Short Description
 
