@@ -35,7 +35,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[nunchaku\|System-nunchaku]] | [[link]](https://github.com/nunchaku-inria/nunchaku) | [[.nun\|Format-Nunchaku]], [[TPTP\|Format-TPTP]], [[TIP\|Format-TIP]] | maintained |
 | [[OpenSMT\|System-OpenSMT]] | [[link]](http://verify.inf.usi.ch/opensmt2) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[Paradox\|System-Paradox]] | [[link]](https://github.com/nick8325/equinox) | [[TPTP\|Format-TPTP]] | maintained |
-| [[Princess\|System-Princess]] | [[link]](http://www.philipp.ruemmer.org/princess.shtml) | [[TPTP\|Format-TPTP]] | maintained |
+| [[Princess\|System-Princess]] | [[link]](http://www.philipp.ruemmer.org/princess.shtml) | [[TPTP\|Format-TPTP]], [[TPTP\|Format-TPTP]], Princess (.pri) | maintained |
 | [[PyRes\|System-PyRes]] | [[link]](https://github.com/eprover/PyRes) | [[TPTP\|Format-TPTP]] | maintained |
 | [[SMT-RAT\|System-SMT-RAT]] | [[link]](https://smtrat.github.io/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[SMTInterpol\|System-SMTInterpol]] | [[link]](https://ultimate.informatik.uni-freiburg.de/smtinterpol) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
