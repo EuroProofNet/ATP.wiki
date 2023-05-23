@@ -38,7 +38,7 @@ SMTInterpol produces output according to the [SMT-LIB reporting standard](https:
 Proof Format
 ------------
 
-SMTInterpol outputs proofs in the [RESOLUTE](https://ultimate.informatik.uni-freiburg.de/smtinterpol/proof-format.html) format, a simple resolution-based format.
+SMTInterpol outputs proofs in the [RESOLUTE](https://github.com/EuroProofNet/ATP/wiki/Format-Resolute) format, a simple resolution-based format.
 
 Official Page
 -------------
