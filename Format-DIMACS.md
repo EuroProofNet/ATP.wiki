@@ -13,9 +13,12 @@ The file contains comments (starting by a 'c'). Then it contains a header.
 p cnf <number-of-literals> <number-of-clauses>
 ````
 
-Every clause is given by a list of literals (using `a` / `-a` where a is an integer smaller than the number given in the header).
+Every clause is given by a list of literals (using `a` / `-a` where a is an integer smaller than the number given in the header). The separator '0' is used to separate clauses, but usually '0' followed by a line break is used.
 
-Remark that many solvers support compressed files as input and decompress the files as needed.
+Remark that many solvers support compressed files as input and decompress the files as needed. Various tools support only a subset of the input proof format (like comments in the middle of the clauses).
+
+
+
 
 # Example
 
