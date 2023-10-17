@@ -15,6 +15,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[COLIBRI\|System-COLIBRI]] | [[link]](http://colibri.frama-c.com/) | [[SMT-LIB\|Format-SMT-LIB]] | maintained |
 | [[CSE\|System-CSE]] | ??? | [[TPTP\|Format-TPTP]] | maintained |
 | [[cvc5\|System-cvc5]] | [[link]](http://cvc4.cs.nyu.edu/web/) | [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | maintained |
+| [[CaDiCaL\|System-CaDiCaL]] | [[link]](https://github.com/arminbiere/cadical) | [[DIMACS\|Format-DIMACS]] | maintained |
 | [[Decider\|System-Decider]] | [[link]](http://www2.cms.hu-berlin.de/newlogic/webMathematica/Logic/home.jsp) | [[TPTP\|Format-TPTP]] | maintained |
 | [[E\|System-E]] | [[link]](http://www.eprover.org/) | [[TPTP\|Format-TPTP]] | maintained |
 | [[Enigma\|System-Enigma]] | [[link]](https://github.com/ai4reason/enigmatic) | [[TPTP\|Format-TPTP]] | maintained |
