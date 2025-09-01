@@ -22,6 +22,7 @@ Please click on the prover name for its detailed profile (if available) or [[con
 | [[Equinox\|System-Equinox]] | [[link]](https://github.com/nick8325/equinox) | [[TPTP\|Format-TPTP]] | maintained |
 | [[Etableau\|System-Etableau]] | [[link]](https://github.com/hesterj/Etableau) | [[TPTP\|Format-TPTP]] | maintained |
 | [[GKC\|System-GKC]] | [[link]](https://github.com/tammet/gkc) | [[TPTP\|Format-TPTP]] | maintained |
+| [[Goéland\|System-Goeland]] | [[link]](https://github.com/GoelandProver/Goeland) | [[TPTP\|Format-TPTP]] | maintained |
 | [[HOLyHammer\|System-HOLyHammer]] | ??? | [[TPTP\|Format-TPTP]] | maintained |
 | [[iProver\|System-iProver]] | [[link]](http://www.cs.man.ac.uk/~korovink/iprover/) | [[SMT-LIB\|Format-SMT-LIB]], [[TPTP\|Format-TPTP]] | maintained 
 | [[Infinox\|System-Infinox]] | [[link]](https://github.com/nick8325/equinox) | [[TPTP\|Format-TPTP]] | maintained ||
