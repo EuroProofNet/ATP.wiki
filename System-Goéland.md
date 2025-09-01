@@ -28,7 +28,7 @@ Goeland follows the [SZS reporting standard](Format-TPTP#SZS).
 
 Goéland provide proofs in multiple format:
 * [TPTP](Format-TPTP), SZS notation
-* [Rcoq](https://rocq-prover.org/)
+* [Rocq](https://rocq-prover.org/)
 * [LambdaPi](https://lambdapi.readthedocs.io/en/latest/)
 * [SC-TPTP](https://github.com/SC-TPTP/sc-tptp)
 * Answers in the native Goéland format
